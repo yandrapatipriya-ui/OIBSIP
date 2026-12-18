@@ -1,0 +1,549 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #172554;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  width: 100%;
+  min-height: 78px;
+  padding: 16px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #172554;
+}
+
+.logo span,
+h1 span,
+h2 span {
+  color: #4f46e5;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4f46e5;
+}
+
+.nav-btn,
+.primary-btn {
+  display: inline-block;
+  background: #4f46e5;
+  color: white;
+  padding: 12px 23px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-btn:hover,
+.primary-btn:hover {
+  background: #3730a3;
+  transform: translateY(-2px);
+}
+
+.hero {
+  min-height: 610px;
+  padding: 85px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: linear-gradient(120deg, #eef2ff, #f8faff);
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.tagline {
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  font-weight: 800;
+  color: #172554;
+}
+
+.hero-description {
+  margin-top: 22px;
+  color: #64748b;
+  font-size: 16px;
+  max-width: 530px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.secondary-btn {
+  display: inline-block;
+  padding: 11px 23px;
+  border: 1px solid #4f46e5;
+  border-radius: 8px;
+  color: #4f46e5;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  background: #eef2ff;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 45px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+
+.hero-stats h3 {
+  color: #4f46e5;
+  font-size: 25px;
+}
+
+.hero-stats p {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.hero-image {
+  width: 390px;
+  min-height: 350px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #6366f1, #312e81);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 25px 50px rgba(79, 70, 229, 0.2);
+}
+
+.learning-card {
+  background: white;
+  width: 260px;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.book-icon {
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.learning-card h2 {
+  font-size: 21px;
+  color: #172554;
+}
+
+.learning-card p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 8px 0 18px;
+}
+
+.progress-bar {
+  height: 9px;
+  background: #e0e7ff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-bar div {
+  width: 75%;
+  height: 100%;
+  background: #4f46e5;
+  border-radius: 10px;
+}
+
+.learning-card small {
+  color: #64748b;
+}
+
+.floating-icon {
+  position: absolute;
+  top: 35px;
+  right: 25px;
+  background: white;
+  padding: 14px;
+  border-radius: 15px;
+  font-size: 27px;
+}
+
+.section {
+  padding: 85px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 35px;
+  color: #172554;
+  margin-bottom: 20px;
+}
+
+.about > p:last-child {
+  max-width: 750px;
+  margin: auto;
+  color: #64748b;
+}
+
+.courses {
+  background: #f8faff;
+}
+
+.course-grid,
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.course-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: left;
+  border: 1px solid #e2e8f0;
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.12);
+}
+
+.course-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.course-card h3 {
+  font-size: 20px;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.course-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.course-card a {
+  color: #4f46e5;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.feature-item {
+  padding: 30px 20px;
+  background: #f8faff;
+  border-radius: 15px;
+}
+
+.feature-item div {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.feature-item h3 {
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.contact {
+  background: #eef2ff;
+}
+
+.contact > p:not(.tagline) {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.footer {
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: #172554;
+  color: white;
+}
+
+.footer .logo {
+  color: white;
+}
+
+.footer .logo span {
+  color: #a5b4fc;
+}
+
+.footer p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* Responsive design for tablets and mobile phones */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 65px 5%;
+    gap: 30px;
+  }
+
+  .hero-image {
+    width: 320px;
+    min-height: 320px;
+  }
+
+  .course-grid,
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero-buttons,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 390px;
+  }
+
+  .section {
+    padding: 60px 6%;
+  }
+
+  .section h2 {
+    font-size: 28px;
+  }
+
+  .course-grid,
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Contact Form Design */
+
+.contact-form {
+  max-width: 550px;
+  margin: 35px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+#form-status {
+  color: #15803d;
+  font-weight: 600;
+  font-size: 14px;
+}
+/* Course Details Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.65);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-content {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  padding: 35px;
+  border-radius: 18px;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  animation: modalShow 0.3s ease;
+}
+
+.modal-content h2 {
+  color: #312e81;
+  margin: 12px 0;
+}
+
+.modal-content h3 {
+  margin: 20px 0 10px;
+}
+
+.modal-content ul {
+  padding-left: 22px;
+  line-height: 2;
+  color: #475569;
+}
+
+.modal-content p {
+  line-height: 1.7;
+  color: #475569;
+}
+
+.close-modal {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  border: none;
+  background: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #64748b;
+}
+
+#modal-close-btn {
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+@keyframes modalShow {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.contact-form label {
+  display: block;
+  text-align: left;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: -10px;
+  font-size: 14px;
+}
